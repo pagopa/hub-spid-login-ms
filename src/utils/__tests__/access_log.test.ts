@@ -4,7 +4,7 @@ import {
   aSAMLResponseWithoutRequestId,
   aSAMLResponseWithoutFiscalCode
 } from "../../__mocks__/spid";
-import { DOMParser } from "xmldom";
+import { DOMParser } from "@xmldom/xmldom";
 import {
   createAccessLogWriter,
   createAzureStorageAccessLogWriter,

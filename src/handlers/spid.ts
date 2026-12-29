@@ -7,7 +7,7 @@ import { pipe } from "fp-ts/lib/function";
 import { isNone } from "fp-ts/lib/Option";
 import * as TE from "fp-ts/lib/TaskEither";
 import { Task } from "fp-ts/lib/Task";
-import { DOMParser } from "xmldom";
+import { DOMParser } from "@xmldom/xmldom";
 import { IConfig } from "src/utils/config";
 import * as t from "io-ts";
 import * as O from "fp-ts/lib/Option";
